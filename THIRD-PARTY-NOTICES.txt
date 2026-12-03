@@ -1,0 +1,13 @@
+SpireTale - third-party notices
+
+H2 Database Engine 2.2.224
+Copyright (c) 2004-2023 H2 Group. https://h2database.com
+Dual licensed under the Mozilla Public License 2.0 and the Eclipse Public License 1.0;
+included here, its classes unmodified, under the Mozilla Public License 2.0.
+License: https://www.mozilla.org/MPL/2.0/
+         https://h2database.com/html/license.html
+Source code: https://github.com/h2database/h2database (version 2.2.224)
+             https://repo1.maven.org/maven2/com/h2database/h2/2.2.224/
+
+Hytale is a trademark of Hypixel Studios. SpireTale is not made nor endorsed by Hypixel
+Studios. It uses content of the game and includes assets adapted from it.
