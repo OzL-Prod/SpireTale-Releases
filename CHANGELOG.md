@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.1 (2026-12-03)
+
+Softer first floors.
+
+- First floors: monsters and guardians have half their health and damage on floor 1, growing to all of it on floor 10.
+- On a floor, after 8 seconds without a hit taken or dealt, you slowly get health back (1% per second) until the floor
+  crumbles.
+- Floor chests: health potions are twice as likely (70% instead of 35%).
+- `SpireTale.json` is updated on its own: the chances you changed are kept.
+
 ## 1.1.0 (2026-12-03)
 
 First public release.
