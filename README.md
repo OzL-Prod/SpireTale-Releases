@@ -81,6 +81,8 @@ You enter with two items in your hotbar, an empty bag and one set of armor: choo
 
 Free to play, alone or on your server. Re-uploading or modifying the mod is not allowed: see [LICENSE](https://github.com/OzL-Prod/SpireTale-Releases/blob/main/LICENSE). Third-party components: [THIRD-PARTY-NOTICES](https://github.com/OzL-Prod/SpireTale-Releases/blob/main/THIRD-PARTY-NOTICES.txt).
 
+[Changelog](https://github.com/OzL-Prod/SpireTale-Releases/blob/main/CHANGELOG.md)
+
 Found a bug? [Open an issue](https://github.com/OzL-Prod/SpireTale-Releases/issues).
 
 Made by **OzL Prod** - [ozlprod.click](https://ozlprod.click)
