@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.3 (2026-12-04)
+
+More ways to level the Acrobatics and Miner jobs.
+
+- Acrobatics: 1 XP for each jump from the ground, and 1 XP every 10 blocks you sprint. Nothing in creative mode, while flying or riding.
+- Miner: dirt and grass blocks give 1 XP each.
+- A new Acrobatics icon: a running shoe.
+- `SpireTale.json` is updated on its own: the job XP lines you changed are kept.
+
 ## 1.1.2 (2026-12-04)
 
 A cheaper Artifact Bench.
