@@ -44,7 +44,7 @@ Every floor is a new set of floating islands linked by bridges. Cross them, beat
 ## Getting started
 
 1. **Talk to Tessel**, the Broken Climber, near the world spawn: he gives you a copper core.
-2. **Craft an Artifact Bench** at the Workbench (10 copper ingots, 4 wood trunks, 1 cyan crystal).
+2. **Craft an Artifact Bench** at the Workbench (5 copper ingots, 4 wood trunks, 1 crystal of any colour).
 3. **Make your first artifact**: the core, a copper weapon and 5 copper ingots.
 4. **Craft a copper portal** at the Workbench (20 rocks, 1 copper ingot), place it and walk through.
 

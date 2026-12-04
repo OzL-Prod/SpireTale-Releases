@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.2 (2026-12-04)
+
+A cheaper Artifact Bench.
+
+- The Artifact Bench is crafted with 5 copper ingots instead of 10, and a crystal of any colour instead of a cyan one.
+- The Weapon Bench's Misc tab, where the copper greatsword, spear, staff and fire grimoire are, shows the word MISC.
+
 ## 1.1.1 (2026-12-03)
 
 Softer first floors.
