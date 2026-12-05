@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.2.0 (2026-12-05)
+
+A new ability bar, and an easier climb.
+
+- New ability bar: with an artifact in hand, SpireTale's own bar replaces the game's. Your special is a round slot that fills as it charges and lights up once ready, with your class's picture. Your two rune spells show their cooldown and the seconds left. The staff's freeze and the spellbook's Void Wave get their own slot on the right, darkened when you lack the mana.
+- Your weapon glows once its special is charged. Taking another slot in hand loses the charge, as with the game's weapons.
+- Your keys on the bar: Hytale does not let a server read your key binds yet, so set them in your settings (the cogwheel of the artifact menu). Click a field, press your key, and it shows above its slot. X clears it.
+- The staff's freeze and the spellbook's Void Wave now have a 5 s cooldown.
+- Easier climb: monsters reach their full strength on floor 20 instead of 10, and reinforcements come every 30 s down to 15 s, instead of every 20 s down to 10 s.
+- Doors: every bridge end now has a closed door. Open and close it yourself to shut yourself in a room instead of facing the whole floor. The way to the portal stays open, and the boss room keeps its own doors.
+- More Exit Crystals: 8 % per floor chest instead of 4 %, 0.4 % per monster instead of 0.2 %, one mini-boss in two, and every boss.
+- Acrobatics: a jump gives XP only once you moved 3 blocks and 2 seconds passed since the last one that did. No more levelling up by jumping in place.
+- `SpireTale.json` is updated on its own: the values you changed are kept.
+
 ## 1.1.5 (2026-12-04)
 
 Smoother servers. Nothing changes in the game.
