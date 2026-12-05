@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.2.2 (2026-12-05)
+
+> **Every special plays fair**: the Battleaxe's special spends its charge again, and every weapon's special now waits its turn.
+
+### ⚔️ Specials
+
+- **Battleaxe**: Earth Shatter **empties the special's bar** again when you use it.
+- **Every special has a cooldown**: the Shortbow (Arrow Rain), the Staff (Chain Lightning), the Sword and shield (Shield Throw) and the Daggers (Blade Dance) now wait **10 s** before the next one, like the other weapons. The seconds left show on the special's slot.
+
+### ⚙️ Server admins
+
+- `/spiretale weapon remove <player> [number]`: lists the artifacts an online player carries. With a number, it takes that one out of their inventory. The looks they unlocked stay.
+- `/spiretale weapon charge`: fills your special's charge at once, to try the specials.
+
 ## 1.2.1 (2026-12-05)
 
 > **The adventure flows on**: each tranche's boss hands you the metal of the next floors, and Farmer becomes a real job.
