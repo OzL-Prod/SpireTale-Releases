@@ -1,5 +1,32 @@
 # Changelog
 
+## 1.2.1 (2026-12-05)
+
+> **The adventure flows on**: each tranche's boss hands you the metal of the next floors, and Farmer becomes a real job.
+
+### 🏔️ The climb
+
+- **The next tranche's core**: the first time you slay the boss that ends a tranche (floors 10, 20, 40, 60…), a core of the next tier falls at your feet. It is the metal of the floors ahead, so you can forge your artifact up to them. It drops on the ground because you carry one core at a time: keep the one you want. Your party members get theirs too.
+
+### 🌾 Farmer
+
+- **Tilling** with a hoe: **1 XP**.
+- **Watering** with a watering can: **1 XP**.
+- **Planting a seed**: **1 XP** for the Farmer, no longer for the Builder.
+- **Farmer's bench**: each item crafted there gives **3 Farmer XP** instead of Artisan XP.
+- **Harvest**: every ripe crop gives its XP, picked with **F** or with a **sickle**, including the ones you planted yourself.
+
+### 🎨 Job icons
+
+- A real felling axe for the Lumberjack.
+- The Acrobatics speed lines now stay inside the badge.
+- A small hammer above the Artisan's anvil.
+
+### ⚙️ Server admins
+
+- New `Jobs` settings in `SpireTale.json`: `TillXp`, `WaterXp`, `SeedXp`, `Seeds`, `FarmBenchXp`, `FarmBench`. Your file is updated on its own, and the values you changed are kept.
+- The game sends nothing when a hoe tills, a watering can waters or a sickle harvests. SpireTale therefore overrides these vanilla interactions (`Hoe_Till`, `Watering_Can_Use`, `Watering_Can_Use_3x3`, `Sickle_Swing_Left_Selector`, `Sickle_Swing_Right_Selector`): same content, plus the Farmer XP step.
+
 ## 1.2.0 (2026-12-05)
 
 A new ability bar, and an easier climb.
