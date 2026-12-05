@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.2.3 (2026-12-05)
+
+> **Artifacts go to war**: where your server allows PvP, every spell, special and passive now counts against other players too.
+
+### ⚔️ PvP
+
+- **Spells and specials hit players**: in a world where PvP is on (the same rule as normal weapon hits), your spells and your special now strike other players, never yourself, your allies or a player in creative mode.
+- **Effects too**: bleeds, burns, slows, curses and stuns land on players. The Staff's freeze only shows its frost on a player, and taunts have no hold on players.
+- **Passives too**: Hemorrhage, Marked Prey, Onyx Breaker, Provocation and damage reflection work against players as well.
+- **No help for your foes**: heals and support zones (Prayer, Radiant Wave, Unbreakable Faith, Sanctuary, Devotion Aura) never help an enemy player.
+- **Shadow Servant**: it now attacks enemy players too.
+- **The Veil**: an Assassin in the Veil is unseen and **untouchable** by enemy players until they strike, like a guardian in its Veil.
+
+### 🔊 Sound
+
+- The Battleaxe's Earth Shatter explosion is **8 dB quieter**.
+
+### ⚙️ Server admins
+
+- PvP follows each world's `IsPvpEnabled` setting: turn it off in a world and nothing changes there.
+- Who counts as an ally is decided by a companion server mod through `PowerTargets.Allies`. Without one, every other player in a PvP world is a foe.
+
 ## 1.2.2 (2026-12-05)
 
 > **Every special plays fair**: the Battleaxe's special spends its charge again, and every weapon's special now waits its turn.
