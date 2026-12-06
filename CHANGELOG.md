@@ -1,5 +1,45 @@
 # Changelog
 
+## 1.3.0 (2026-12-07)
+
+> **The Awakenings reborn**: every class gets its own Weapon Mastery to earn, and the Feats of Strength are now always on.
+
+### ✨ The Awakenings window
+
+- **Three clear sections**: **Weapon Awakenings** (your tree's Path and Alliance, carried by the artifact), **Weapon Mastery** and **Feats of Strength** (yours, whatever you hold).
+- No more toggles, counters or limit on active Awakenings: everything you earn works.
+
+### ⚔️ Weapon Mastery: one trial per class
+
+Each one stays hidden until you earn it, then works whenever you hold an artifact of that class.
+
+- **Phantom** (Daggers): **20 kills** in a single Veil. The Veil lasts **50 %** longer.
+- **Earthbreaker** (Battleaxe): **10 kills** with one Earth Shatter, **10 times**. The special charges **25 %** faster.
+- **Unbowed** (Greatsword): survive Last Stand **100 times**. It lasts **2 s** longer.
+- **Martyr** (Mace): heal an ally under **5 %** health **100 times**. Heals **+10 %**.
+- **Hawkeye** (Shortbow): **1,000 kills** from more than **20 blocks**. Piercing Shot fires at once, without drawing the bow.
+- **Stormreturn** (Spear): **2 kills** with one throw, **50 times**. The spear's way back drags the monsters it goes through.
+- **Necrolord** (Spellbook): **1,000 kills** by your servants. **One more** servant.
+- **Stormcaller** (Staff): Chain Lightning striking **5 monsters**, **100 times**. **3 more** jumps and a **25 %** shorter cooldown.
+- **Bulwark** (Sword and shield): take **100,000 damage** from provoked monsters. Divine Shield **+30 %**.
+
+### 🏆 Feats of Strength, always active
+
+- **Tightrope**, **Giantslayer**, **Phoenix** and **Untouchable** as before.
+- **Spirebound** (reach floor **11**): more characteristics and XP depending on the metal of the highest tranche you reached, up to **+5 %** and **+10 %** at Prisma.
+- **Orvan's Bane** (slay Orvan) and **Prisma Pantheon** (every class at Prisma level **250**): prestige feats, no combat effect.
+- The one-per-server uniques are gone (Chosen of the Spire, Onyx Breaker's damage, Prisma Heart).
+
+### 🖼️ Menus
+
+- The Config window has **Back** (to the artifact menu) and **Close** at the bottom.
+- The artifact menu's bottom buttons are a little narrower, to make room for one more.
+
+### ⚙️ Server admins
+
+- `/spiretale ability sleep|progress|wakeall|reset <player>`: take back a Weapon Mastery or Feat, see a player's trials, wake everything or reset it all (to test).
+- A companion server mod can decide which aura a player shows (`PlayerAuras`) and add a **Cosmetic** button to the artifact menu (`MenuButtons`).
+
 ## 1.2.3 (2026-12-05)
 
 > **Artifacts go to war**: where your server allows PvP, every spell, special and passive now counts against other players too.
