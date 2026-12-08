@@ -1,5 +1,37 @@
 # Changelog
 
+## 1.3.1 (2026-12-08)
+
+> **The Looks Bench**: every class gets a new default look, the first artifacts come back as free prototypes, and artifact cores drop a little more often.
+
+### 🎨 The Looks Bench
+
+- **A new bench** to craft at the workbench (**10** copper ingots, **4** trunks, **1** purple crystal): it shows the looks of the artifact in your hand and lets you switch between them.
+- **A new default look** for every class, the one the Artifact Bench makes.
+- **The prototype**: the very first look of the artifacts, kept as a second look. Both are **free for everyone**.
+- **Prisma shine**: a faint white aura around the Prisma default looks, in hand.
+
+### 📦 Cleaner item list
+
+- The artifacts are now **in order** in the creative list: default look by metal, then the other looks, then the prototype; ready and thrown items at the end.
+- **Nothing to do on your side**: an artifact made before takes its new item by itself in your inventory (the classic look becomes the default one), and racks and records still read the old ones.
+
+### 💎 Artifact cores
+
+- You can carry **one core of each metal** (was one in all).
+- Cores drop **a little more often**: monsters **0.1 %**, chests **4 %**, mini-bosses **7 %**, bosses **20 %**.
+
+### 🌾 Jobs and Awakenings
+
+- **Farmer**: no more XP for watering a soil that is already wet.
+- **Spirebound** now shows in the metal you reached, with the bonus it gives (**+x %** characteristics, **+x %** XP).
+- **Weapon Mastery** and **Feats of Strength** keep their full height in the Awakenings window, even with one line or none.
+
+### ⚙️ Server admins
+
+- **Config version 38**: a core chance still at its old default takes the new value; a chance you changed is kept.
+- Server mods can add their own looks and lock them behind their own price (`LookLocks`).
+
 ## 1.3.0 (2026-12-07)
 
 > **The Awakenings reborn**: every class gets its own Weapon Mastery to earn, and the Feats of Strength are now always on.
