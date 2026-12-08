@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.3.2 (2026-12-08)
+
+> **The Weapon Hook**: hang your artifact on a wall and admire it, in solo as on any server.
+
+### 🪝 The Weapon Hook
+
+- **A new block** to craft at the workbench (Tinkering: **6** trunks, **2** iron ingots): hung on a wall, it shows **one artifact**.
+- **Hang it**: use the hook with an artifact in hand. **Take it back**: use it empty-handed.
+- **Your weapon stays yours**: only its owner can take it or break the hook, and a hook broken some other way gives the weapon back. Nothing is ever lost.
+
+### 🎨 Every look hangs right
+
+- The **default looks** and the **prototypes** each have their own pose on the hook, tuned in game: blades, axes, maces, spears and staves hang across the wall, bows and spellbooks in their own way.
+
+### ⚙️ For mod authors
+
+- Mods can plug their own racks and looks into the hook's engine: `RackKind`, `RackExtension`, `RackLayout.withDesignPoses`.
+- `ArtifactEvents` now takes **several listeners**.
+
 ## 1.3.1 (2026-12-08)
 
 > **The Looks Bench**: every class gets a new default look, the first artifacts come back as free prototypes, and artifact cores drop a little more often.
