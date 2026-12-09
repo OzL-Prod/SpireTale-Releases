@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.4.0 (2026-12-09)
+
+> **The Samurai**: a tenth class joins the tower. Draw the katana, read the blow, and strike first.
+
+### ⚔️ A new weapon: the katana
+
+- **Craft a Copper Katana** in the weapon bench's **Misc** tab (**6** copper ingots, **2** trunks, **4** fibres), then turn it into an artifact at the **Artifact Bench**.
+- Its own look: a **red disc guard**, the gem set in the pommel, a fine curved blade, in all **8 metals** from Copper to Prisma (the Prisma one with its white glow).
+- Stat tree: **Strength**, **Dexterity**, **crit chance** and **crit damage**, then **Health** and **special charge**.
+
+### 🗡️ The Samurai's kit
+
+- **Iaijutsu** (attack spell): hold it to take the stance, eyes closed, blade level. Hits taken meanwhile are **25 %** lighter (**50 %** at Prisma) and each one adds **+10 %** to the draw. Release for a flash slash on the foe you aim at. After **3** hits taken (**+1** per metal), it draws by itself.
+- **Concentration** (boost spell): **+10** crit chance and a wider Perfect Parry, with blue flames on the arms and burning blue eyes.
+- **Sharpened Blade** (passive): every hit in a row on the same target adds **+10 %** to the next (**+5 %** per metal), up to **3** times (**+1** per metal).
+- **Perfect Parry** (passive): raise your guard just as a hit lands. You take **no damage**, and the hit goes back to the attacker.
+- **Unleashed Blades** (special attack): hold **1 s** in guard, then flash from foe to foe for **3** strikes (**+1** per metal) within **5** blocks (**+1** per metal). Nothing can touch you meanwhile, and the last strike hits **×2.5**.
+
+### 📝 Good to know
+
+- The katana is **not found in the tower yet**: no fallen samurai for now. The Pantheon still counts the nine other classes.
+
 ## 1.3.2 (2026-12-08)
 
 > **The Weapon Hook**: hang your artifact on a wall and admire it, in solo as on any server.

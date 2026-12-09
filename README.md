@@ -20,7 +20,7 @@ Every floor is a new set of floating islands linked by bridges. Cross them, beat
 ### Your artifact
 - A weapon **bound to you**: it levels up with your kills, evolves from metal to metal and follows you through death.
 - A **stat tree** to shape it your way, and **Awakenings**, hidden powers woken by your feats.
-- **Nine classes**, one per weapon. Each has two spells, two passives and a special attack:
+- **Ten classes**, one per weapon. Each has two spells, two passives and a special attack:
 
 | Weapon | Class | Attack spell | Boost spell | Special attack |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ Every floor is a new set of floating islands linked by bridges. Cross them, beat
 | Spear | Lancer | Sweep | Iron Guard | Spear Wall |
 | Mace | Cleric | Radiant Wave | Prayer | Sanctuary |
 | Spellbook | Occultist | Shadow Bolt | Shadow Servant | Soul Rupture |
+| Katana | Samurai | Iaijutsu | Concentration | Unleashed Blades |
 
 ### Jobs
 - **Miner, lumberjack, farmer, artisan, builder and acrobat**: play as you like, and your character gets stronger.
