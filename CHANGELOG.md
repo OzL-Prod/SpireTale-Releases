@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.4.1 (2026-12-09)
+
+> **Memory fix**: the server no longer keeps old tower floors in memory after a cancelled hit.
+
+### 🧠 Memory
+
+- A hit that is traced but never lands (a **Perfect Parry**, the **Veil**) no longer keeps its floor in memory. Long sessions in the tower stay light.
+
+### 🛠️ For server admins
+
+- New operator command `/spiretale floor stress <player> <floors> [--seconds=n]` (from the console too): the player climbs that many floors by themselves, then leaves the tower. Handy to check your server's memory after a climb.
+
+### 💡 Good to know
+
+- If your server runs **Alec's Tamework**, tower floors can stay in memory: up to 5.16.0, Tamework keeps every removed world it has seen. A daily restart keeps the memory in check until it is fixed.
+
 ## 1.4.0 (2026-12-09)
 
 > **The Samurai**: a tenth class joins the tower. Draw the katana, read the blow, and strike first.
