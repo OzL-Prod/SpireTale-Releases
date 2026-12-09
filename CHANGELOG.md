@@ -1,5 +1,41 @@
 # Changelog
 
+## 1.5.0 (2026-12-09)
+
+> **The climb**: every metal brings its own monsters, the floors glow with warm light, XP keeps flowing as you climb, and the Samurai joins the tower.
+
+### 👹 New monsters for every metal
+
+- **Thorium**: the sands — sand skeletons and zombies, scorpions, cobras.
+- **Cobalt**: the frost — frost skeletons and zombies, yetis, frost spirits.
+- **Adamantite**: fire — burnt and incandescent skeletons, burnt zombies, Emberwulf.
+- **Mithril**: the undead — wraiths, ghouls, the Shadow Knight, werewolves, pirates.
+- **Onyxium**: creatures of the Void.
+- **Prisma**: golems and mythic beasts.
+- Iron keeps its Outlanders and Scaraks.
+
+### 🔥 Warm light in the floors
+
+- A **lantern** hangs in every part of the ceiling and a **brazier** burns at the foot of each corner column, next to the glow of the metal's meteorites.
+
+### 📈 Fair XP
+
+- A weapon starts again at level 1 on each new metal: it now gets **full XP** from stronger monsters. Only monsters **20 levels or more under** your weapon still give little.
+
+### ⚔️ The Samurai in the tower
+
+- Katanas can now be **found in chests**, and the **fallen samurai** guards some floors: Iaijutsu, Concentration, and Unleashed Blades flashing from player to player.
+- The Pantheon now counts **10 classes**.
+- The katana hangs on the **Weapon Hook** like the new greatswords.
+
+### ⚖️ Balance
+
+- **Cleric's mace**: its normal swings deal **65 %** of before (it out-damaged the katana); its spells are unchanged.
+
+### 🛠️ For server admins
+
+- Config version **39**: floor tiers still at their old defaults take the new monsters automatically; edited tiers are kept.
+
 ## 1.4.1 (2026-12-09)
 
 > **Memory fix**: the server no longer keeps old tower floors in memory after a cancelled hit.
