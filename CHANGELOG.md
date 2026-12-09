@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.5.0 (2026-12-09)
+## 1.4.2 (2026-12-09)
 
 > **The climb**: every metal brings its own monsters, the floors glow with warm light, XP keeps flowing as you climb, and the Samurai joins the tower.
 
