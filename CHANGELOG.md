@@ -1,5 +1,47 @@
 # Changelog
 
+## 1.5.1 (2026-12-10)
+
+> **The samurai's strikes**: the katana's parry hits back for real, its Iaijutsu burns with blue fire, and its guard rings like steel.
+
+### 🗡️ Perfect Parry
+
+- A parried hit is now **sent back at its full strength** (it came back as nothing when the guard had already blocked it).
+- The samurai **leaves the guard and cuts** a quarter of a second after the parry: the attacker takes the hit and flinches.
+
+### 🔥 Iaijutsu
+
+- While you hold the stance, **blue flames** run along the whole blade and **grow with each hit you take**, with a small burn at each step.
+- At **full charge** the cut goes off by itself a moment after the last hit: you see the swing, with a **blue fire trail**.
+
+### 🧘 Concentration
+
+- Now also **+25 % critical damage**, on top of its **+10 %** critical chance.
+- The Perfect Parry's window grows with the metal: **+0.1 s** at copper, **+0.05 s** more for each metal above (**0.45 s** at Prisma).
+
+### 🛡️ Katana guard
+
+- Blocking with the katana now **sounds like steel**, not wood.
+
+### 🛠️ For server admins
+
+- No config change (still version **41**). Runs on Hytale **0.8** (`>=0.8.0 <0.9.0`).
+
+## 1.5.0 (2026-12-10)
+
+> **Hytale 0.8**: SpireTale now runs on the new version of the game.
+
+### ⚙️ Hytale 0.8
+
+- SpireTale **1.5.0 runs on Hytale 0.8** (and only on 0.8). Use 1.4.5 for a server still on 0.7.
+- A basic port: **no game change**. Your towers, weapons, jobs and saves carry on as before.
+- Other players' spells stay hidden for those who chose to hide them.
+
+### 🛠️ For server admins
+
+- Manifest range `>=0.8.0 <0.9.0`.
+- No config change (still version **41**).
+
 ## 1.4.5 (2026-12-10)
 
 > **The rainbow portal**: the way to the hub now swirls with every metal's colors, so you can't miss it.
