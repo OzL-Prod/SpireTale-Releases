@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.4 (2026-12-10)
+
+> **Weapons hung right**: your weapons sit properly on the Weapon Hook again.
+
+### 🪝 Weapon Hook
+
+- Since 1.4.3 the Default weapons are bound like the vanilla ones, which turned them a **quarter turn** on the hooks: every class hangs the right way again.
+- The **battleaxe**, **sword**, **daggers**, **staff** and **katana** were re-tuned in game, so each sits neatly against the wall.
+
 ## 1.4.3 (2026-12-10)
 
 > **The looks held right**: the Default weapons now sit properly in your hands, the spear flies straight, the tranche portals let you start higher, and weapons level up faster.
