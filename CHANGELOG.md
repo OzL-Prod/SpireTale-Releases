@@ -1,5 +1,30 @@
 # Changelog
 
+## 1.4.3 (2026-12-10)
+
+> **The looks held right**: the Default weapons now sit properly in your hands, the spear flies straight, the tranche portals let you start higher, and weapons level up faster.
+
+### 🗡️ Weapons held right
+
+- The **Default looks** of every weapon now follow the animations like the vanilla weapons: no more weapon drifting out of the hands in guard, attacks or slams.
+- The **Default spear** is held the right way when you throw it, and **flies straight** to its target (it flew upright).
+- The **battleaxe** sits higher in its guard, both hands on the haft; the **daggers** keep their grip in guard.
+
+### 🌀 Tranche portals: start higher
+
+- Inside a metal tranche, a **start every 10 floors** opens once you slay the boss just before it.
+- When you have more than one, the portal **asks where you want to climb from**: the tranche's first floor or the **two highest** starts open.
+
+### 📈 Faster weapon levels
+
+- The level curve is **gentler** (exponent **1.2**, was 1.5).
+- Each metal of the floor's tranche gives **+25 % XP** per kill: nothing extra on copper, **+175 %** on Prisma floors.
+
+### 🛠️ For server admins
+
+- New key `XpPerMetal` (default **0.25**) in the `Token` section.
+- Config version **40**: a file still at the old curve (`XpExponent` 1.5) takes **1.2**; an edited value is kept.
+
 ## 1.4.2 (2026-12-09)
 
 > **The climb**: every metal brings its own monsters, the floors glow with warm light, XP keeps flowing as you climb, and the Samurai joins the tower.
