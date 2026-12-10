@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.4.5 (2026-12-10)
+
+> **The rainbow portal**: the way to the hub now swirls with every metal's colors, so you can't miss it.
+
+### 🌈 Rainbow portal
+
+- A new portal theme, **Rainbow**: the colors of all **8 metals** turn in a spiral round the disc, and each metal's sparks are drawn into it.
+- The **entrance steles** (the way to the hub) take it by default, to tell them apart from the floor and tranche portals.
+
+### 🛠️ For server admins
+
+- New theme id `Rainbow` for `Portals.EntranceTheme` (and the tiers' `PortalTheme`).
+- Config version **41**: an `EntranceTheme` still at the old default `Sky` becomes `Rainbow`; any other choice is kept.
+- A stele already placed keeps its color: **break it and place it again** to light it in the rainbow.
+
 ## 1.4.4 (2026-12-10)
 
 > **Weapons hung right**: your weapons sit properly on the Weapon Hook again.
