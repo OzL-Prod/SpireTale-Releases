@@ -1,5 +1,34 @@
 # Changelog
 
+## 1.5.2 (2026-12-11)
+
+> **The Game Master's flip-flop**: the Game Master has arrived, and he brought his flip-flop.
+
+### 🩴 The Super Flip-Flop
+
+- **A hidden class**, only in the creative inventory: 8 metals, each at its metal's max level. Swung as a club, a slap on every hit.
+- **Ultra Slap**: hold the wind-up, let go, and the foe flies about 100 blocks; every foe within 15 blocks is stunned and shakes.
+- **Ultra Boost**: a giant ×4 for 30 s under a dark sky (health ×1,000,000, damage ×100), with its icon and time left by the hotbar.
+- **Throw** (guard + left click): it ricochets on up to 8 foes like a shield, then comes back to the hand.
+- **I Am the Game Master** (crouch + right click): teleport up to 50 blocks; the foe aimed at is stunned.
+- **Game Master's Fury**: every kill explodes.
+- **Slipper Comet**: a giant burning flip-flop falls from a sky on fire; every foe within 80 blocks dies.
+
+### 🏃 Options
+
+- **Dash on a double tap**: in the cogwheel of the artifact menu, the acrobat's dash can ask for two quick taps of Shift instead of one. Off by default.
+
+### 🔧 Fixes
+
+- **Sickle**: it no longer uproots unripe crops.
+- **Artifact Bench**: every artifact's preview is framed whole and centred.
+- **Icons**: the Artifact Bench's icon faces the same way as the game's benches.
+
+### 🛠️ For server admins
+
+- The Artisan's refund never gives an artifact back (a safeguard).
+- No config change (still version **41**). Runs on Hytale **0.8** (`>=0.8.0 <0.9.0`).
+
 ## 1.5.1 (2026-12-10)
 
 > **The samurai's strikes**: the katana's parry hits back for real, its Iaijutsu burns with blue fire, and its guard rings like steel.
