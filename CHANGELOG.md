@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.5.3 (2026-12-11)
+
+> **The Weapon Stele**: show off your artifact on a glowing pedestal of stone and gold.
+
+### 🏛️ Weapon Stele
+
+- **A new block**, three quarters of a block high, crafted at the **Workbench** (Tinkering): **10** stone bricks and **2** gold bars.
+- **Put an artifact on it**: it lies on top exactly like an item dropped on the ground, turning with its beam.
+- **It lights up** while it holds a weapon (glowing runes, a warm light), and goes dark once empty.
+- **Same rules as the Weapon Hook**: artifacts only; only the one who put it there takes it back (empty-handed) or breaks the stele, and gets the weapon back in their inventory. Nobody picks it up, by walking over it or with **F**.
+
+### 🛠️ For server admins
+
+- No config change (still version **41**). Runs on Hytale **0.8** (`>=0.8.0 <0.9.0`).
+
 ## 1.5.2 (2026-12-11)
 
 > **The Game Master's flip-flop**: the Game Master has arrived, and he brought his flip-flop.
