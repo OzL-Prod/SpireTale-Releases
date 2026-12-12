@@ -1,5 +1,54 @@
 # Changelog
 
+## 1.5.6 (2026-12-12)
+
+> **The Assassin's blades**: crits fill a halo of blades on your back, and Blade Dance throws them as homing missiles.
+
+### 🗡️ Blade Halo (new passive, replaces Backstab)
+
+- **Every critical blow** of your daggers or of **Shadow Strike** adds a blade spinning in a ring on your back, with **your daggers' look and metal**.
+- **3 blades** at copper, **one more per metal**, **10** at Prisma.
+- Bleed ticks and other spells don't count, nor anything while **Blade Dance** cools down.
+- The blades are lost when you **die**, **leave**, or **put the daggers away**.
+- **Special bar**: only the blades charge it now (a third per crit at copper). In first person, a **row of daggers** over the stamina bar shows them, each one outlined in the special's blue once the ring is full.
+
+### 🌀 Blade Dance (reworked)
+
+- A **ninja seal**, then the ring's blades leave **one by one as homing missiles**.
+- They fan out and **curve onto the foes** within **8 blocks** (**+1 per metal**), spread over them, **60%** of a hit each.
+- They spin as they fly, with a **trail in your metal's colour** (a **rainbow** at Prisma).
+- A blade whose target dies **flies on to the nearest foe**; with no foe around, the blades scatter and fade.
+
+### 🌑 Veil
+
+- A kill in the Veil now **starts it again for its full length on every monster**, not only the tower's.
+- Your body's **dark tint stays** through it until the Veil ends.
+
+### 🛠️ For server admins
+
+- No config change.
+- New operator command: `/spiretale daggers blades <player> <count>` sets the blades on a player's back.
+- Runs on Hytale **0.8** (`>=0.8.0 <0.9.0`).
+
+## 1.5.5 (2026-12-12)
+
+> **A new welcome**: three illustrated pages to get started on SpireTale.
+
+### 🏰 Welcome page
+
+- **Three illustrated pages**, **Next** from one to the other:
+  - **Welcome to SpireTale**: the jobs and their **bonuses**, the ever-changing **tower**, its **precious loot** and your **artifact**'s XP.
+  - **Craft your artifact**: **Tessel, the Broken Climber** gives you your first **Copper Artifact Core**, then the **Artifact Bench** makes your artifact.
+  - **Watch out, danger!**: die in the tower and you lose **your inventory**, but never **your artifact**.
+- Key words in **gold**, in English and French.
+- **"Don't show again"** is on the last page.
+- **Everyone sees it again once**, even players who had hidden the old page.
+
+### 🛠️ For server admins
+
+- No config change.
+- Runs on Hytale **0.8** (`>=0.8.0 <0.9.0`).
+
 ## 1.5.4 (2026-12-12)
 
 > **The climb waits for you**: a crash on a floor no longer costs your climb, and every crop now gives the farmer its own XP.
