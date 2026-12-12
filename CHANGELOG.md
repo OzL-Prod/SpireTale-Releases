@@ -1,5 +1,34 @@
 # Changelog
 
+## 1.5.4 (2026-12-12)
+
+> **The climb waits for you**: a crash on a floor no longer costs your climb, and every crop now gives the farmer its own XP.
+
+### 🗼 Disconnected in the tower
+
+- **Your run waits 5 minutes** after a disconnect (a game that crashed on a floor no longer ends the climb).
+- **The floor's time is on hold** while one of its climbers is away; the others are told when it stops and when it runs again.
+- **Back in time** on your floor: the climb goes on. **If your floor crumbled** meanwhile, you join your party on its highest floor, or leave the tower alive with everything you carry.
+- **Never stuck again** on a floor where no portal works.
+
+### 🌾 Farmer XP by crop
+
+- A ripe harvest gives the XP of its crop's **Farmer Bench tier**: wheat and lettuce **2**, carrot and corn **3**, cauliflower and turnip **4**, aubergine and pumpkin **5**, tomato and chilli **6**, cotton and rice **7**, potato **8**, onion **10**. Other plants keep **3**.
+
+### 🎨 Creative inventory
+
+- The **SpireTale** tab shows the mod's icon.
+
+### 🔧 Fixes
+
+- **Stats after a reconnect**: the character's stats are put back on a player who comes back.
+
+### 🛠️ For server admins
+
+- Config version **42**: each crop gets its own XP line in `Jobs` (`Plant_Crop_<Crop>_*`), before the line of every crop; added on its own to an existing config.
+- **For mod makers**: the artifact menu has three free slots (`Extra1` to `Extra3`, `MenuButtons`) for a mod built on SpireTale.
+- Runs on Hytale **0.8** (`>=0.8.0 <0.9.0`).
+
 ## 1.5.3 (2026-12-11)
 
 > **The Weapon Stele**: show off your artifact on a glowing pedestal of stone and gold.
