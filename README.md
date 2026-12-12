@@ -63,7 +63,7 @@ You enter with two items in your hotbar, an empty bag and one set of armor: choo
 
 | | |
 |---|---|
-| Hytale | 0.7.5 up to, not including, 0.8.0 |
+| Hytale | 0.8.0 up to, not including, 0.9.0 |
 | Single player | Yes |
 | Servers | Yes |
 | Languages | English, French |
