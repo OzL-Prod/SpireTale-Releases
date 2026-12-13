@@ -57,9 +57,11 @@ You enter with two items in your hotbar, an empty bag and one set of armor: choo
 
 ## Installation
 
-1. Download `SpireTale-<version>.jar`.
-2. Put it in the `Mods` folder of your Hytale user data, or in the `mods` folder of your server.
-3. Enable it for your world, and play.
+SpireTale is made of **six mods that work together**: SpireTale, SpireTale CrossLib, SpireTale Artifacts, SpireTale Jobs, SpireTale Enemies and Tinker's Trove. You need all of them.
+
+1. Download `SpireTale-<version>-all.zip`: the six files are in it.
+2. **Unzip it** into the `Mods` folder of your Hytale user data, or into the `mods` folder of your server. Remove the older SpireTale files.
+3. Enable the six mods for your world, and play.
 
 | | |
 |---|---|
@@ -67,14 +69,14 @@ You enter with two items in your hotbar, an empty bag and one set of armor: choo
 | Single player | Yes |
 | Servers | Yes |
 | Languages | English, French |
-| Required mods | None |
+| Required mods | SpireTale CrossLib, SpireTale Artifacts, SpireTale Jobs, SpireTale Enemies, Tinker's Trove |
 | Optional mods | Alec's Tamework!, Angler's Almanac |
 
 ---
 
 ## Configuration
 
-`SpireTale.json`, in the mod's data folder, sets the tower: floor time, island sizes, skies, monsters, guardians, loot and more. Operators also have the `/spiretale` commands.
+`SpireTale.json`, in the mod's data folder, sets the tower: floor time, island sizes, skies, monsters, loot and more. The artifacts, the jobs and the guardians have their own files: `SpireTaleArtifacts.json`, `SpireTaleJobs.json` and `SpireTaleEnemies.json`. Operators also have the `/spiretale` commands.
 
 ---
 

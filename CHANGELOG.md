@@ -1,5 +1,43 @@
 # Changelog
 
+## 2.0.0 (2026-12-13)
+
+> **Preparing the future by rebuilding the project architecture. One tower, several mods**: SpireTale is now split into parts that work together, and Tinker's Trove joins the climb. Your characters, artifacts and levels are kept.
+
+### 🧩 SpireTale is now several mods
+
+- **SpireTale**: the tower, its floors and your character.
+- **SpireTale Artifacts**: the ten weapons, their spells and their looks.
+- **SpireTale Jobs**: miner, lumberjack, farmer, artisan, builder and acrobat.
+- **SpireTale Enemies**: the fallen climbers, guardians of the tower.
+- **SpireTale CrossLib**: the small library that links them.
+- **Tinker's Trove**: our additions to Hytale, which also works without SpireTale.
+
+You need **all six files**: they are together in `SpireTale-2.0.0-all.zip`. Unzip it into your mods folder.
+
+### 🧰 New with Tinker's Trove
+
+- The **Weapon Stele** now shows **any item**, not only artifacts.
+- **Mithril, onyxium and Prisma armors** are stronger, and you can craft them all.
+- At the **furnace**, **2 ingots** melt into **1** of the next metal, from adamantite to Prisma.
+
+### 🗼 The tower
+
+- **Legendary chest**: never empty any more. It holds a piece of armor of the floor's metal, or something rarer: an **Exit Crystal**, an **artifact core** or an **Artifact Tear**.
+- **Artifacts are no longer found in the tower**: you craft them and level them up. The ones you have stay yours.
+
+### 🔧 Fixes
+
+- Crafting **several items at once** gives the XP of every item, not just one.
+- The **Assassin's ring of blades** no longer breaks for a few seconds when you arrive on a floor.
+
+### 🛠️ For server admins
+
+- **Back up your world first**, then update **all six mods together**: the server does not start with a part missing or too old.
+- Your settings move by themselves from `SpireTale.json` to `SpireTaleArtifacts.json`, `SpireTaleJobs.json` and `SpireTaleEnemies.json`, with your values.
+- To find artifacts in the tower again: `ArtifactMiniBoss` and `ArtifactBoss`, in the `Loot` section of `SpireTale.json`.
+- Runs on Hytale **0.8** (`>=0.8.0 <0.9.0`).
+
 ## 1.5.6 (2026-12-12)
 
 > **The Assassin's blades**: crits fill a halo of blades on your back, and Blade Dance throws them as homing missiles.
