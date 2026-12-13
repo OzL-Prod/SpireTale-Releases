@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.0.1 (2026-12-13)
+
+> **A small fix for the guardian floors.** Your characters, artifacts and levels are kept.
+
+### 🔧 Fix
+
+- **Guardian floors** (every **5** floors): when a mini-boss or a boss left its room and died outside before anyone stepped in, the **door to the portal** stayed shut. Both doors now open **as soon as you enter the room**. Thanks to the player who reported it!
+
+### 🛠️ For server admins
+
+- **Only SpireTale changes**: replace `SpireTale-2.0.0.jar` with `SpireTale-2.0.1.jar`. The five other mods stay at **1.0.0**.
+- Coming from **1.5.6 or older**? Read the **2.0.0** notes first: you need **all six mods**.
+- Runs on Hytale **0.8** (`>=0.8.0 <0.9.0`).
+
 ## 2.0.0 (2026-12-13)
 
 > **Preparing the future by rebuilding the project architecture. One tower, several mods**: SpireTale is now split into parts that work together, and Tinker's Trove joins the climb. Your characters, artifacts and levels are kept.
