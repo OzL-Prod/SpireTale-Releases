@@ -1,5 +1,35 @@
 # Changelog
 
+## 2.0.2 (2026-12-14)
+
+> **The monsters of the tower, reworked.** Your characters, artifacts and levels are kept.
+
+### ⚔️ Sergeants
+
+- **Lone elites**: about **1 room in 5** has one, and now and then one joins the fight later.
+- **Much tougher**, with the powers of their kind: fighters **charge or slam**, shooters **take aim along a red line**, casters **blow up the ground under your feet**.
+- Every power **shows on the ground before it strikes**. Dodge it, or lose about **a quarter of your health**, before armor.
+
+### 💎 Prisma floors
+
+- New monsters worth the climb: **earth, flame, frost, thunder and firesteel golems**, a **Rex**, an **aberrant zombie**, a **void spectre** and a **shadow knight**.
+
+### 🤖 Ancient Constructs
+
+- If the **Ancient Constructs** mod (by DanBagh) is installed, its constructs join the tower from **floor 21**, and its **Titan** guards about **1 floor in 5**. Without it, nothing changes.
+
+### 🔧 Fixes
+
+- **Chests** no longer stand behind the braziers.
+- **Monsters** no longer appear stuck in the corners.
+- **Guardians** can no longer hit you through their closed door.
+
+### 🛠️ For server admins
+
+- Replace **two jars together**: `SpireTale-2.0.2.jar` and `SpireTaleEnemies-1.0.1.jar`. The other mods do not change.
+- `SpireTale.json` is updated by itself, and the monster lists you changed are kept. See `Sergeants` (chances, powers) and the new `ModMonsters` list (monsters of other mods).
+- Runs on Hytale **0.8** (`>=0.8.0 <0.9.0`).
+
 ## 2.0.1 (2026-12-13)
 
 > **A small fix for the guardian floors.** Your characters, artifacts and levels are kept.
