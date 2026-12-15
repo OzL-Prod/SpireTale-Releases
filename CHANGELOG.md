@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.0.3 (2026-12-15)
+
+> **The Prisma floors, worth the fight.** Your characters, artifacts and levels are kept.
+
+### 💎 Prisma floors
+
+- **2.5 times the XP** from the common monsters and the sergeants: they had become much tougher, and did not pay for it. This comes with **SpireTale Artifacts 1.0.2**.
+- **The aberrant zombie is gone.** Left to face: the **five golems**, the **Rex**, the **void spectre** and the **shadow knight**.
+
+### 🛠️ For server admins
+
+- Replace **two jars**: `SpireTale-2.0.3.jar` and `SpireTaleArtifacts-1.0.2.jar`. The other mods do not change.
+- `SpireTale.json` is updated by itself, and the monster lists you changed are kept.
+- New setting `PrismaFactor` (**2.5**) in `SpireTaleArtifacts.json`, section `Token`.
+- Runs on Hytale **0.8** (`>=0.8.0 <0.9.0`).
+
 ## 2.0.2 (2026-12-14)
 
 > **The monsters of the tower, reworked.** Your characters, artifacts and levels are kept.
